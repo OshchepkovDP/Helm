@@ -18,10 +18,10 @@
 ### Ответ:
 
 Скриншот создания неймспейсов и релизов. А так же вывода команды helm list -A
-![]()
+![helm-list.jpg](https://github.com/OshchepkovDP/Helm/blob/main/img/helm-list.jpg)
 
 Скриншот просмотра подов
-![]()
+![kubectl-get-pods.jpg](https://github.com/OshchepkovDP/Helm/blob/main/img/kubectl-get-pods.jpg)
 
 Скриншот с выводом детального описания каждого релиза
-![]()
+![helm-status.jpg](https://github.com/OshchepkovDP/Helm/blob/main/img/helm-status.jpg)
